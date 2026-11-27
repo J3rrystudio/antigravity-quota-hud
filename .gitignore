@@ -3,3 +3,4 @@ Thumbs.db
 *.asar
 *.bak
 node_modules/
+daemon.pid
