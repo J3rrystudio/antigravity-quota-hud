@@ -14,7 +14,7 @@ if exist "%APPDATA%\Microsoft\Windows\Start Menu\Programs\Antigravity.lnk" (
   start "" "%APPDATA%\Microsoft\Windows\Start Menu\Programs\Antigravity.lnk"
 ) else if defined ANTIGRAVITY_INSTALL_DIR if exist "%ANTIGRAVITY_INSTALL_DIR%\Antigravity.exe" (
   start "" "%ANTIGRAVITY_INSTALL_DIR%\Antigravity.exe"
-) else if exist "%LOCALAPPDATA%\Programsntigravity\Antigravity.exe" (
-  start "" "%LOCALAPPDATA%\Programsntigravity\Antigravity.exe"
+) else if exist "%LOCALAPPDATA%\Programs\antigravity\Antigravity.exe" (
+  start "" "%LOCALAPPDATA%\Programs\antigravity\Antigravity.exe"
 )
 exit /b 0
